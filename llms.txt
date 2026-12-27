@@ -1,0 +1,16 @@
+# Imagicosmos
+
+> Imagicosmos ist der gemeinsame Name für vier Programme, die Fotos gestalten und präsentieren. Private Software-Projekte aus Deutschland, Sprache: Deutsch.
+
+Die Programme:
+
+- **Imagichron** – Fotos erzählen: persönliche Bilder-Zeitreisen für Feste mit Geschichte. Programm für Windows, im Microsoft Store. https://imagichron.de/
+- **Imagiclique** – Fotos teilen: Status-Bilder für WhatsApp und Instagram aus eigenen Fotos und Videos, als App auf dem Android-Handy oder als Web-App (Testphase). https://imagiclique.de/
+- **Imagicoll** – Fotos sammeln und bewahren: Die Android-App „Fotos sichern“ bringt Handy-Fotos über das WLAN zu Hause auf den eigenen PC, in den Katalog für Windows (im Microsoft Store), ohne Cloud und ohne Konto. Fotoalben für die Familie und eine Fotowand für Feiern sind in Arbeit. https://imagicoll.de/
+- **Imagicruise** – Fotos von Reisen: Reiseberichte Tag für Tag mit Ereignissen, Fotos und Route auf der Karte; am Handy festhalten, am PC ausarbeiten, ohne Konto; vorab planen und Tage als Status teilen; als App auf dem Android-Handy, als Web-App und als Studio für Windows im Microsoft Store (Testphase). https://imagicruise.de/
+
+Grundsätze: einfach zu bedienen, keine Werbung, die Fotos bleiben bei ihren Besitzern. Nach außen geht nur, was die Nutzer selbst anstoßen.
+
+## Seiten
+
+- [Startseite](https://imagicosmos.de/): die vier Programme und die Grundsätze
